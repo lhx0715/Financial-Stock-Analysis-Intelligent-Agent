@@ -1,0 +1,8 @@
+langchain==0.1.20
+langchain-openai==0.1.8
+langgraph==0.0.64
+chromadb==0.4.24
+pypdf==4.0.1
+yfinance==0.2.33
+tavily-python==0.3.1
+python-dotenv==1.0.0
